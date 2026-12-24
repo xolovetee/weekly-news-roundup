@@ -61,10 +61,10 @@ It's for business owners with a newsletter, a podcast, a live show or a weekly p
 
 Pick one story and bring it to Friday Strategy Sips, my free live business consulting call. We meet every Friday at 6:30 pm ET, and you can ask me how to use it to get people talking.
 
-**[Save my seat](https://xolovetee.com/friday-sips/)**
+**[Save my seat](https://xolovetee.com/friday-sips/?utm_source=github&utm_medium=readme&utm_campaign=weekly-news-roundup)**
 
 ## License
 
 Free to use, change and share with my name on it. It's not for resale, and the full terms are in the [license](LICENSE).
 
-Built by [Tee](https://xolovetee.com/about/), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/).
+Built by [Tee](https://xolovetee.com/about/?utm_source=github&utm_medium=readme&utm_campaign=weekly-news-roundup), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/?utm_source=github&utm_medium=readme&utm_campaign=weekly-news-roundup).

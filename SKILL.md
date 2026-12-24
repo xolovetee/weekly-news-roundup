@@ -5,7 +5,7 @@ description: Finds the week's best stories for someone's industry and puts them 
 
 # Weekly News Roundup
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=weekly-news-roundup).
 
 One page, once a week, with the stories worth talking about. It should take five minutes to read and be ready to talk from.
 
